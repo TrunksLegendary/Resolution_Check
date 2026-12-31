@@ -1,0 +1,441 @@
+{
+ "type": "conversation.list",
+ "conversations": [
+  {
+   "id": "1",
+   "created_at": 1793610000,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "a"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>My refund for order 48213 has not arrived</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "assumed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1793618640
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793610086,
+      "body": "<p>Here is an article.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2",
+   "created_at": 1794042000,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "a"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Where is the money for order 48213?</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "routed_to_team"
+   },
+   "statistics": {
+    "last_close_at": 1794050640
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1794042086,
+      "body": "<p>Here is an article.</p>"
+     },
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "admin"
+      },
+      "created_at": 1794050640,
+      "body": "Looking into it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "3",
+   "created_at": 1793610000,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "b"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>How do I reset my password?</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "confirmed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1793618640
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793610086,
+      "body": "<p>Here is an article.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "4",
+   "created_at": 1793869200,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "b"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Can I add a second user to my plan?</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "assumed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1793877840
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793869286,
+      "body": "<p>Here is an article.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "5",
+   "created_at": 1793696400,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "c"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>The app crashes when I export a report</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "assumed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1793705040
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793696486,
+      "body": "<p>Here is an article.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6",
+   "created_at": 1794474000,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "c"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Export report crashes the app again</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "assumed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1794482640
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1794474086,
+      "body": "<p>Here is an article.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "7",
+   "created_at": 1793696400,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "d"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Change delivery address</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "assumed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1793705040
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793696486,
+      "body": "<p>Here is an article.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "8",
+   "created_at": 1793955600,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "d"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Delivery still going to wrong place, driver called neighbour yesterday evening</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "routed_to_team"
+   },
+   "statistics": {
+    "last_close_at": 1793964240
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793955686,
+      "body": "<p>Here is an article.</p>"
+     },
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "admin"
+      },
+      "created_at": 1793964240,
+      "body": "Sorry"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9",
+   "created_at": 1793782800,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "e"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Cancel my subscription</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "assumed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1793791440
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793782886,
+      "body": "<p>Here is an article.</p>"
+     },
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "user"
+      },
+      "created_at": 1794042000,
+      "body": "I was charged anyway"
+     }
+    ]
+   }
+  },
+  {
+   "id": "10",
+   "created_at": 1793782800,
+   "contacts": {
+    "contacts": []
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Opening hours</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "assumed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1793791440
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793782886,
+      "body": "<p>Here is an article.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "11",
+   "created_at": 1795856400,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "f"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Update my card</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "assumed_resolution"
+   },
+   "statistics": {
+    "last_close_at": 1795865040
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1795856486,
+      "body": "<p>Here is an article.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "12",
+   "created_at": 1793869200,
+   "contacts": {
+    "contacts": [
+     {
+      "id": "g"
+     }
+    ]
+   },
+   "source": {
+    "subject": "",
+    "body": "<p>Talk to a person</p>"
+   },
+   "ai_agent_participated": true,
+   "ai_agent": {
+    "resolution_state": "routed_to_team"
+   },
+   "statistics": {
+    "last_close_at": 1793877840
+   },
+   "conversation_parts": {
+    "conversation_parts": [
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "bot"
+      },
+      "created_at": 1793869286,
+      "body": "<p>Here is an article.</p>"
+     },
+     {
+      "part_type": "comment",
+      "author": {
+       "type": "admin"
+      },
+      "created_at": 1793877840,
+      "body": "Hi"
+     }
+    ]
+   }
+  }
+ ]
+}
