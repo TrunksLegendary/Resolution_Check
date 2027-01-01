@@ -46,7 +46,7 @@ def plain(text):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text or ""))).strip()
 
 
-# ---------- reading exports ----------
+# reading exports
 
 def from_intercom(c):
     """One conversation from Intercom's REST API ("retrieve a conversation")."""
@@ -129,7 +129,7 @@ def load(path):
     return out
 
 
-# ---------- did it last? ----------
+# did it last?
 
 def words(text):
     out = set()
@@ -209,7 +209,7 @@ def summarise(convs, verdicts, prices, human_cost):
             "worst": each(bill + staff(RETURNED, UNSURE), n[LASTED])}
 
 
-# ---------- output ----------
+# output
 
 def report(convs, verdicts, s, days, human_cost):
     by_id, n, money = {c.id: c for c in convs}, s["counts"], lambda x: "none" if x is None else f"${x:,.2f}"
